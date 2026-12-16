@@ -57,4 +57,4 @@ The battery feeds the buck converter, whose 5 V output powers both the ESP32 and
 
 - No wheel encoder inputs.
 - No copper keepout under the ESP32 antenna, so wireless range may be reduced.
-- Module fit (especially the OLED, knob and buck converter) has not been verified on a physical board.
+  
